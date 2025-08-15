@@ -1,0 +1,11 @@
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\NumConverterBackend.exe
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\appsettings.Development.json
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\appsettings.json
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\NumConverterBackend.dll
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\NumConverterBackend.deps.json
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\NumConverterBackend.runtimeconfig.json
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\NumConverterBackend.pdb
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\Microsoft.OpenApi.dll
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\kayde\Desktop\Projects\technologyone-test\NumConverterBackend\NumConverterBackend\publish\Swashbuckle.AspNetCore.SwaggerUI.dll

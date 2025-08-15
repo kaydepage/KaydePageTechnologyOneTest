@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{435AFF7E-FD82-4DA0-A93B-9CFA760001C4}|NumConverterBackend\\NumConverterBackend.csproj|c:\\users\\kayde\\desktop\\projects\\kaydepagetechnologyonetest\\code\\numconverterbackend\\numconverterbackend\\controllers\\numconvertercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435AFF7E-FD82-4DA0-A93B-9CFA760001C4}|NumConverterBackend\\NumConverterBackend.csproj|solutionrelative:numconverterbackend\\controllers\\numconvertercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C659DCB7-4F33-411C-8297-C702F37BE200}|NumConverterBackend.Tests\\NumConverterBackend.Tests.csproj|c:\\users\\kayde\\desktop\\projects\\kaydepagetechnologyonetest\\code\\numconverterbackend\\numconverterbackend.tests\\numconvertercontrollertests.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C659DCB7-4F33-411C-8297-C702F37BE200}|NumConverterBackend.Tests\\NumConverterBackend.Tests.csproj|solutionrelative:numconverterbackend.tests\\numconvertercontrollertests.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435AFF7E-FD82-4DA0-A93B-9CFA760001C4}|NumConverterBackend\\NumConverterBackend.csproj|c:\\users\\kayde\\desktop\\projects\\kaydepagetechnologyonetest\\code\\numconverterbackend\\numconverterbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{435AFF7E-FD82-4DA0-A93B-9CFA760001C4}|NumConverterBackend\\NumConverterBackend.csproj|solutionrelative:numconverterbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{435AFF7E-FD82-4DA0-A93B-9CFA760001C4}|NumConverterBackend\\NumConverterBackend.csproj|c:\\users\\kayde\\desktop\\projects\\kaydepagetechnologyonetest\\code\\numconverterbackend\\numconverterbackend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{435AFF7E-FD82-4DA0-A93B-9CFA760001C4}|NumConverterBackend\\NumConverterBackend.csproj|solutionrelative:numconverterbackend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NumConverterControllerTests.cs.cs",
+              "DocumentMoniker": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\NumConverterBackend.Tests\\NumConverterControllerTests.cs.cs",
+              "RelativeDocumentMoniker": "NumConverterBackend.Tests\\NumConverterControllerTests.cs.cs",
+              "ToolTip": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\NumConverterBackend.Tests\\NumConverterControllerTests.cs.cs",
+              "RelativeToolTip": "NumConverterBackend.Tests\\NumConverterControllerTests.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T06:56:28.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\NumConverterBackend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "NumConverterBackend\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\NumConverterBackend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "NumConverterBackend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-22T02:07:54.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NumConverterController.cs",
+              "DocumentMoniker": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\NumConverterBackend\\Controllers\\NumConverterController.cs",
+              "RelativeDocumentMoniker": "NumConverterBackend\\Controllers\\NumConverterController.cs",
+              "ToolTip": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\NumConverterBackend\\Controllers\\NumConverterController.cs*",
+              "RelativeToolTip": "NumConverterBackend\\Controllers\\NumConverterController.cs*",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T06:46:17.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\NumConverterBackend\\Program.cs",
+              "RelativeDocumentMoniker": "NumConverterBackend\\Program.cs",
+              "ToolTip": "C:\\Users\\kayde\\Desktop\\Projects\\KaydePageTechnologyOneTest\\code\\NumConverterBackend\\NumConverterBackend\\Program.cs",
+              "RelativeToolTip": "NumConverterBackend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T05:35:36.364Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "ContainingType": "NumConverterBackend.Controllers.NumConverterController",
+    "Method": "Get",
+    "RelativePath": "NumConverter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "number",
+        "Type": "System.Single",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetNumConversion"
+  }
+]
